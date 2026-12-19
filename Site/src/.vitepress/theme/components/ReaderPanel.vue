@@ -10,7 +10,7 @@ import {
   VlSegmentedControl,
   useWidthTransition,
   type SegmentOption,
-} from '@valance-ui/vue'
+} from '@mizauka/valance-ui-vue'
 import TabBar from './TabBar.vue'
 import {
   useWorkbenchState,

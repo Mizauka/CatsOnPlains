@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
-import { VlBadge, VlStatusBar } from '@valance-ui/vue'
+import { VlBadge, VlStatusBar } from '@mizauka/valance-ui-vue'
 import { useThemeMode } from '../composables/useThemeMode'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 

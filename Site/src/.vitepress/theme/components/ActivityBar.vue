@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { VlActivityBar, type ActivityBarItem } from '@valance-ui/vue'
+import { VlActivityBar, type ActivityBarItem } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState, type ActivitySection } from '../composables/useWorkbenchState'
 
 const {

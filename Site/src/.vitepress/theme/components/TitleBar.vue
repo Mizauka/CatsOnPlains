@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { VlTitleBar } from '@valance-ui/vue'
+import { VlTitleBar } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 
 const {

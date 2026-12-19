@@ -6,7 +6,7 @@ import {
   VlSegmentedControl,
   VlStepper,
   type SegmentOption,
-} from '@valance-ui/vue'
+} from '@mizauka/valance-ui-vue'
 import {
   useThemeMode,
   type AccentScheme,

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { VlButton, VlTabBar, type TabBarItem } from '@valance-ui/vue'
+import { VlButton, VlTabBar, type TabBarItem } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 
 const emit = defineEmits<{

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
-import { VlPushDrawer, VlSplitPane } from '@valance-ui/vue'
+import { VlPushDrawer, VlSplitPane } from '@mizauka/valance-ui-vue'
 import TitleBar from './components/TitleBar.vue'
 import ActivityBar from './components/ActivityBar.vue'
 import ExplorerPanel from './components/ExplorerPanel.vue'

@@ -9,7 +9,7 @@ import {
   VlPanel,
   VlSegmentedControl,
   type SegmentOption,
-} from '@valance-ui/vue'
+} from '@mizauka/valance-ui-vue'
 import { useWorkbenchState, type SearchScope } from '../composables/useWorkbenchState'
 import { novelSearchIndex } from '../../data/novel-search-index'
 import type { NovelDocItem } from '../../data/novel-manifest'

@@ -3,7 +3,7 @@ import {
   type ThemePreference,
   type ResolvedTheme,
   type AccentScheme,
-} from '@valance-ui/vue'
+} from '@mizauka/valance-ui-vue'
 
 export type { ThemePreference, ResolvedTheme, AccentScheme }
 

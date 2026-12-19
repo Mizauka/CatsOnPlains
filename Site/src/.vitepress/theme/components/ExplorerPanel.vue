@@ -9,7 +9,7 @@ import {
   VlScrollArea,
   VlSegmentedControl,
   type SegmentOption,
-} from '@valance-ui/vue'
+} from '@mizauka/valance-ui-vue'
 import ExplorerTree from './ExplorerTree.vue'
 import ExplorerTiles from './ExplorerTiles.vue'
 import SearchPanel from './SearchPanel.vue'

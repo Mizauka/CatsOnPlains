@@ -8,9 +8,9 @@ importers:
 
   .:
     dependencies:
-      '@valance-ui/vue':
-        specifier: link:../../ValanceUI/packages/vue
-        version: link:../../ValanceUI/packages/vue
+      '@mizauka/valance-ui-vue':
+        specifier: ^0.5.0-alpha.1
+        version: 0.5.0-alpha.1(vue@3.5.46(typescript@5.9.3))
       vue:
         specifier: ^3.5.13
         version: 3.5.46(typescript@5.9.3)
@@ -448,6 +448,12 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
+
+  '@mizauka/valance-ui-vue@0.5.0-alpha.1':
+    resolution: {integrity: sha512-v4un0rMiysIn2/Uzw3J/pX09ercnqbv8j4JMZeB4iUzO39iU9bqSKBxRrIAZ3IUJRqA3YDrWb74zFwh2Zmju8Q==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      vue: ^3.5.0
 
   '@rollup/rollup-android-arm-eabi@4.68.8':
     resolution: {integrity: sha512-7l9FdeCGjhmMTVePgndK4t9u5tLR+VuTTMoyc0PscqZDdYjS07ZsQ0vQYsWsODu/ZZYPG7WVJwbUZ77n1hVT+w==}
@@ -1418,6 +1424,10 @@ snapshots:
   '@iconify/types@2.0.0': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
+
+  '@mizauka/valance-ui-vue@0.5.0-alpha.1(vue@3.5.46(typescript@5.9.3))':
+    dependencies:
+      vue: 3.5.46(typescript@5.9.3)
 
   '@rollup/rollup-android-arm-eabi@4.68.8':
     optional: true

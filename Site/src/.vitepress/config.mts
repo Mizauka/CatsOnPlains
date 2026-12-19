@@ -61,10 +61,10 @@ export default defineConfig({
       dedupe: ['vue'],
     },
     optimizeDeps: {
-      exclude: ['@valance-ui/vue'],
+      exclude: ['@mizauka/valance-ui-vue'],
     },
     ssr: {
-      noExternal: ['@valance-ui/vue'],
+      noExternal: ['@mizauka/valance-ui-vue'],
     },
     server: {
       host: '0.0.0.0',

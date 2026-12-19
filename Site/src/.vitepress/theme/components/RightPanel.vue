@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { VlBadge, VlEmptyState, VlPanel, VlTabs, type TabOption } from '@valance-ui/vue'
+import { VlBadge, VlEmptyState, VlPanel, VlTabs, type TabOption } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 
 const { activeDoc } = useWorkbenchState()

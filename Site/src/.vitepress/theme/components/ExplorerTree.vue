@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { VlBadge, VlIcon } from '@valance-ui/vue'
+import { VlBadge, VlIcon } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 import type { NovelChapter, NovelDocItem } from '../../data/novel-manifest'
 

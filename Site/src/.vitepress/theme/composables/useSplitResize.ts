@@ -1,1 +1,1 @@
-export { useSplitResize, type SplitResizeOptions } from '@valance-ui/vue'
+export { useSplitResize, type SplitResizeOptions } from '@mizauka/valance-ui-vue'

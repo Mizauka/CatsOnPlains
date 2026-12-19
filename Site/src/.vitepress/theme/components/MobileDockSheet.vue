@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { VlBadge, VlDockSheet, VlEmptyState } from '@valance-ui/vue'
+import { VlBadge, VlDockSheet, VlEmptyState } from '@mizauka/valance-ui-vue'
 import { useWorkbenchState } from '../composables/useWorkbenchState'
 
 const { activeDoc, readingProgress, mobileSheetDetent, setMobileSheetDetent } =
